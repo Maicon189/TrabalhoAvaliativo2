@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a1a;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+
+.container {
+  width: 760px;
+  height: 440px;
+  background-color: black;
+  margin: 20px auto;
+  padding: 25px;
+}
+
+
+.menu {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+.botao {
+  border: 1px solid #555;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  padding: 10px 14px;
+}
+
+
+.ativo {
+  border: 1px solid white;
+  text-decoration: underline;
+}
+
+
+.conteudo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.personagem {
+  width: 320px;
+}
+
+.personagem img {
+  width: 100%;
+  display: block;
+}
+
+
+.inventario {
+  width: 370px;
+}
+
+.titulo {
+  border-bottom: 1px solid #555;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+
+.titulo span {
+  font-size: 16px;
+}
+
+.itens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+
+.item {
+  position: relative;      
+  width: 115px;
+  height: 115px;
+  border: 1px solid #555;
+}
+
+.item img {
+  width: 100%;
+  height: 70px;  
+  margin-top: 15px;       
+  object-fit: contain;
+}
+
+
+.quantidade {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  border: 1px solid white;
+  color: #00cc00;
+  font-size: 12px;
+  padding: 3px 6px;
+  border-radius: 3px;
+}
+
+
+.zero {
+  border: 1px solid white;
+  color: red;
+}
+
+
+.equipado {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 18px;
+  height: 18px;
+  border: 1px solid white;
+  border-radius: 50%;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.marcado {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  width: 18px;
+  height: 18px;
+  fill: white;
+}
+
+
+.vazio {
+  border: 1px dashed #555;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.vazio svg {
+  width: 20px;
+  height: 20px;
+  fill: white;
+  margin-bottom: 8px;
+}
+
+.vazio p {
+  font-size: 9px;
+  color: white;
+}
